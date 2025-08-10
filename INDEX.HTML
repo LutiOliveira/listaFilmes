@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <!-- Define o idioma da página como português do Brasil. -->
+  <head>
+    <!-- Define a codificação de caracteres para suportar acentuação e caracteres especiais. -->
+    <meta charset="UTF-8" />
+    <!-- Configura a viewport para garantir que a página seja responsiva em diferentes dispositivos. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Conecta a folha de estilo externa (CSS) ao documento. -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Define o título da página que aparece na aba do navegador. -->
+    <title>Filmeterapia</title>
+  </head>
+  <body>
+    <!-- Início do cabeçalho principal da página. -->
+    <header>
+      <!-- Título principal da página. -->
+      <h1>Meus melhores Filmes</h1>
+    </header>
+    <!-- Início do conteúdo principal da página. -->
+    <main>
+      <!-- Seção para a barra de pesquisa e o botão. -->
+      <section>
+        <!-- Campo de entrada de texto para o usuário digitar o nome do filme. -->
+        <input
+          type="text"
+          placeholder="Digite o nome do filme"
+          id="campo-pesquisa"
+        />
+        <!-- Botão que, ao ser clicado, executa a função 'pesquisar()' definida em app.js. -->
+        <button onclick="pesquisar()">Pesquisar</button>
+      </section>
+      <!-- Seção para exibir os resultados da pesquisa. -->
+      <!-- O 'id="resultados-pesquisa"' é usado pelo JavaScript para selecionar este elemento. -->
+      <section class="resultados-pesquisa" id="resultados-pesquisa">
+        <!-- O conteúdo desta seção será gerado dinamicamente pelo JavaScript. -->
+      </section>
+    </main>
+    <!-- Início do rodapé da página. -->
+    <footer>
+      <!-- Parágrafo com as informações do desenvolvedor. -->
+      <p>Desenvolvido por Luti Oliveira</p>
+    </footer>
+    <!-- Conecta o arquivo JavaScript que contém a lista de dados (filmes). -->
+    <script src="dados.js"></script>
+    <!-- Conecta o arquivo JavaScript que contém a lógica da função 'pesquisar()'. -->
+    <script src="app.js"></script>
+  </body>
+</html>
